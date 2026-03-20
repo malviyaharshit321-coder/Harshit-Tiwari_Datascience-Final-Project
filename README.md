@@ -18,15 +18,12 @@ This project focuses on analyzing real-world sales patterns to extract actionabl
 * **Business Recommendation:** Inventory should be optimized ahead of peak months to meet the forecasted demand for tech gadgets.
 
 ##  File Structure
-- 'SoftGrowTech_FinalProject_SalesAnalysis.ipynb': The complete source code and data visualizations.
+- 'Harshit-tiwari-Datascience-Final-Project.ipynb': The complete source code and data visualizations.
 - 'sales_data.csv': The dataset used for the analysis.
 - 'README.md': Project documentation and insights summary.
 
-##  How to Run
-1. Clone the repository:
-   git clone https://github.com/malviyaharshit321-coder/Harshit-Tiwari_Datascience-Final-Project
-2. Open the '.ipynb' file in **Google Colab** or **Jupyter Notebook**.
-3. Run all cells to regenerate the visualizations and reports.
+## Project Report
+Drive link https://drive.google.com/file/d/14Ii4k_3U5q8NeQoSVkp_hs3HXpI_g4P1/view?usp=drive_link
 
 ---
 **Author:** Harshit Tiwari  
